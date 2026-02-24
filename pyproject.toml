@@ -1,0 +1,20 @@
+[project]
+name = "url-enricher"
+version = "0.1.0"
+description = "Enrich input URLs with extra information"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dnspython>=2.8.0",
+    "python-whois>=0.9.6",
+]
+
+[project.scripts]
+ue-cli = "url_enricher.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = []
